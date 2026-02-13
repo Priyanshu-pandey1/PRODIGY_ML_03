@@ -51,8 +51,8 @@ By tuning the regularization parameter and balancing weights, the model successf
 4.  **Evaluation:** Analyzed performance using a **Classification Report** to verify that both classes were being predicted correctly.
 
 ---
-
-**Intern Name:** **Priyanshu Pandey**
-**Track:** **Machine Learning**
-**Company:** **Prodigy InfoTech**
-**Internship Month:** **February 2026**
+---
+* **Intern Name:** **Priyanshu Pandey**
+* **Track:** **Machine Learning**
+* **Company:** **Prodigy InfoTech**
+* **Internship Month:** **February 2026**
